@@ -50,6 +50,6 @@ I'm currently a software engineer **[@viu](https://www.viu.com)** based in 🌁 
 <img src="https://github-readme-stats.vercel.app/api?username=wulaiyin789&amp;show_icons=true&amp;count_private=true" alt="wulaiyin789" />
 
 <div class="container">
-    <h4> Success does not consist in never making mistakes but in never making the same one a second time.</h4>
-    <p>- George Bernard Shaw</p>
+    <h4> Opportunities multiply as they are seized.</h4>
+    <p>- Sun Tzu</p>
 </div>
