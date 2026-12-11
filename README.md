@@ -50,6 +50,6 @@ I'm currently a software engineer **[@viu](https://www.viu.com)** based in 🌁 
 <img src="https://github-readme-stats.vercel.app/api?username=wulaiyin789&amp;show_icons=true&amp;count_private=true" alt="wulaiyin789" />
 
 <div class="container">
-    <h4> Man is made by his belief. As he believes, so he is.</h4>
-    <p>- Bhagavad Gita</p>
+    <h4> Each day provides it's own gifts.</h4>
+    <p>- Marcus Aurelius</p>
 </div>
