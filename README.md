@@ -50,6 +50,6 @@ I'm currently a software engineer **[@viu](https://www.viu.com)** based in 🌁 
 <img src="https://github-readme-stats.vercel.app/api?username=wulaiyin789&amp;show_icons=true&amp;count_private=true" alt="wulaiyin789" />
 
 <div class="container">
-    <h4> You can't stay in your corner of the Forest waiting for others to come to you. You have to go to them sometimes.</h4>
-    <p>- A.A. Milne</p>
+    <h4> When you repeat a mistake, it is not a mistake anymore: it is a decision.</h4>
+    <p>- Paulo Coelho</p>
 </div>
