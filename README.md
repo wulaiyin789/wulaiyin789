@@ -50,6 +50,6 @@ I'm currently a software engineer **[@viu](https://www.viu.com)** based in 🌁 
 <img src="https://github-readme-stats.vercel.app/api?username=wulaiyin789&amp;show_icons=true&amp;count_private=true" alt="wulaiyin789" />
 
 <div class="container">
-    <h4> Life was meant to be lived, and curiosity must be kept alive. One must never, for whatever reason, turn his back on life.</h4>
-    <p>- Eleanor Roosevelt</p>
+    <h4> Only those who will risk going too far can possibly find out how far one can go.</h4>
+    <p>- T.S. Eliot</p>
 </div>
