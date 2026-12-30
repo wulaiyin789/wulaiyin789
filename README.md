@@ -50,6 +50,6 @@ I'm currently a software engineer **[@viu](https://www.viu.com)** based in 🌁 
 <img src="https://github-readme-stats.vercel.app/api?username=wulaiyin789&amp;show_icons=true&amp;count_private=true" alt="wulaiyin789" />
 
 <div class="container">
-    <h4> Faith is taking the first step even when you don't see the whole staircase.</h4>
-    <p>- Martin Luther King, Jr.</p>
+    <h4> Never be bored, and you will never be boring.</h4>
+    <p>- Eleanor Roosevelt</p>
 </div>
