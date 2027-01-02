@@ -50,6 +50,6 @@ I'm currently a software engineer **[@viu](https://www.viu.com)** based in 🌁 
 <img src="https://github-readme-stats.vercel.app/api?username=wulaiyin789&amp;show_icons=true&amp;count_private=true" alt="wulaiyin789" />
 
 <div class="container">
-    <h4> Simplicity is the glory of expression.</h4>
-    <p>- Walt Whitman</p>
+    <h4> All cruelty springs from weakness.</h4>
+    <p>- Seneca</p>
 </div>
